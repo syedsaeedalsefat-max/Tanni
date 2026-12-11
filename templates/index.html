@@ -1,11 +1,11 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token }}">
-    <title>তন্বীর জন্য একটি নীলপদ্ম — সিফাতের মনের ম্যানেজার</title>
+    <title>Sekuntum Teratai Biru untuk Tanwi — Manajer Hati Sifat</title>
 
     <!-- Google Fonts: Hind Siliguri (UI), Playfair Display & Noto Serif Bengali (Letter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,7 +40,7 @@
             <img
                 id="teddy-img"
                 src="{% static 'images/teddy_1_welcome.png' %}"
-                alt="সিফাতের মনের ম্যানেজার"
+                alt="Manajer Hati Sifat"
                 class="teddy-image floating"
                 data-base-path="{% static 'images/' %}"
             >
@@ -49,23 +49,23 @@
         <!-- Glassmorphism Speech Bubble -->
         <section id="speech-bubble" class="glass-card speech-bubble fade-in-up" role="status" aria-live="polite">
             <p id="speech-text" class="speech-text">
-                আমি হলাম সিফাতের মনের ম্যানেজার। আমি সবকিছুর হিসাব রাখি। এখানে তোমাকে স্বাগতম, তন্বী! 😊
+                Aku adalah manajer hati Sifat. Aku mencatat segala hal yang ada di hatinya. Selamat datang di sini, Tanwi! 😊
             </p>
 
             <!-- Stage 1 Action -->
             <div id="stage1-actions" class="button-group">
                 <button id="start-btn" class="btn btn-ocean" type="button">
-                    এগিয়ে চলো ✨
+                    Lanjutkan ✨
                 </button>
             </div>
 
             <!-- Stage 2 Lotus Question Actions -->
             <div id="lotus-actions" class="button-group is-hidden">
                 <button id="lotus-yes-btn" class="btn btn-green" type="button">
-                    হ্যাঁ (Yes)
+                    Ya (Yes)
                 </button>
                 <button id="lotus-no-btn" class="btn btn-red" type="button">
-                    না (No)
+                    Tidak (No)
                 </button>
             </div>
         </section>
@@ -73,7 +73,7 @@
         <!-- Stage 4 & 5: Glassmorphism Letter Container -->
         <section id="letter-container" class="glass-card letter-container is-hidden" aria-live="polite">
             <div class="letter-header">
-                <span class="letter-ornament">✦ নীলপদ্ম ও সমুদ্রের চিঠি ✦</span>
+                <span class="letter-ornament">✦ Teratai Biru & Surat Samudra ✦</span>
             </div>
             <div class="letter-body">
                 <p id="letter-text" class="letter-text"></p><span id="letter-cursor" class="typewriter-cursor" aria-hidden="true">|</span>
@@ -82,10 +82,10 @@
             <!-- Stage 5 Final Proposal Buttons -->
             <div id="proposal-actions" class="button-group proposal-actions is-hidden">
                 <button id="final-yes-btn" class="btn btn-yes-pulse" type="button">
-                    হ্যাঁ (Yes)
+                    Ya (Yes)
                 </button>
                 <button id="final-no-btn" class="btn btn-no-dodge" type="button">
-                    না (No)
+                    Tidak (No)
                 </button>
             </div>
         </section>

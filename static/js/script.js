@@ -7,27 +7,27 @@
 
     // ---------- Exact Storyline Content ----------
     const LETTER_TEXT =
-        "বিউফোর্ট স্কেলের মাত্রা যখন ১৪ ছাড়িয়ে ১৫ ছুঁই ছুঁই। সমুদ্রের উত্তাল ইস্পাত কঠিন ঢেউ যখন পৃষ্ঠ ছাড়িয়ে সোজা জানালায় এসে সজোরে আঘাত করবে, নাবিকরা যখন steering ছেড়ে দিয়ে প্রার্থনায় মগ্ন থাকবে, VHF এর ভঙুর হতে থাকা সিগন্যালে যখন নাবিকরা সাহায্যের আবেদন না করে পরিবারের কাছে শেষ বার্তাটুকু দেয়ার জন্য ব্যস্ত হয়ে উঠবে। \n" +
-        'ঠিক সেই মুহূর্তে তোমার হাতে একটা নীলপদ্ম তুলে দেয়ার জন্য হলেও আমি আবার steering ধরতে চাই। তুমি কি আমার সেই "তুমি" হবে যার হাতে একটা পদ্ম তুলে দেয়ার জন্য Poseidon এর চোখে চোখ রেখে কথা বলার সাহস করবো?';
+        "Ketika skala Beaufort melewati angka 14 dan hampir menyentuh 15. Saat ombak samudra yang ganas dan sekeras baja menerjang permukaan dan menghantam langsung ke jendela kapal, ketika para pelaut melepaskan kemudi dan tenggelam dalam doa, saat sinyal VHF yang kian rapuh tak lagi dipakai para pelaut untuk meminta pertolongan, melainkan demi mengirimkan pesan terakhir kepada keluarga mereka.\n" +
+        'Tepat di saat seperti itu, meski hanya demi menyerahkan sekuntum teratai biru ke tanganmu, aku tetap ingin kembali memegang kemudi. Maukah kamu menjadi "kamu"-ku, sosok yang demi meletakkan sekuntum teratai di tangannya, aku berani menatap langsung mata Poseidon?';
 
     const NO_RESPONSES = [
-        "প্লিজ এমন করো না। ও ভালো ছেলে। ও তোমাকে খুবই পছন্দ করে।",
-        "আমি খারাপ খবর ওর কাছে নিয়ে যেতে চাই না। প্লিজ!",
-        "এমনটা করো না। ও খুব কষ্ট পাবে।",
-        "তুমি জানো, চিঠিটা লিখতে ওর কত ঘাম ছুটে গেছিল?",
-        "ও রাতে ঘুমাতে পারে না, শুধু তোমার কথা ভাবে।",
-        "আমার দিকে তাকাও, আমি কত কষ্টে আছি দেখো! (টেডির চোখে পানি)",
-        "ও তোমার জন্য নীলপদ্ম খুঁজতে গিয়ে কত জায়গায় ঘুরেছে জানো?",
-        "আমি কাঁদবো কিন্তু! সত্যিই কাঁদবো!",
-        "একবার ভেবে দেখো, সিফাতের মতো ভালো ছেলে কোথায় পাবে?",
-        "শেষবারের মতো বলছি, 'হ্যাঁ' তে ক্লিক করো!"
+        "Tolong jangan begitu. Dia anak yang baik. Dia sangat menyukaimu.",
+        "Aku tidak mau membawa kabar buruk pulang kepadanya. Tolong ya!",
+        "Jangan seperti ini. Dia akan sangat sedih nanti.",
+        "Kamu tahu tidak, betapa susahnya dia menuliskan surat itu sampai berkeringat?",
+        "Dia tidak bisa tidur di malam hari, hanya memikirkanmu terus.",
+        "Lihat aku, betapa sedihnya aku sekarang! (Teddy sampai menangis)",
+        "Tahukah kamu ke mana saja dia mencari teratai biru itu untukmu?",
+        "Aku benar-benar akan menangis nih! Sungguh, aku akan menangis!",
+        "Coba pikirkan sekali lagi, di mana lagi kamu bisa menemukan pria sebaik Sifat?",
+        "Untuk terakhir kalinya aku bilang, klik tombol 'Ya' ya!"
     ];
 
     const FINAL_SURRENDER_TEXT =
-        "ঠিক আছে খবরটি আমি সিফাতকে জানাবো। তবে তুমি চাইলে এখনো ওকে 'Yes' বাটনে ক্লিক করতে পারো...";
+        "Baiklah, kabar ini akan kusampaikan kepada Sifat. Tapi kalau kamu masih mau, kamu tetap bisa mengklik tombol 'Ya' untuknya...";
 
     const CELEBRATION_TEXT =
-        "ইয়েস!!! আমি জানতাম তুমি রাজি হবে! ❤️ সিফাত এখন খুশিতে পাগল হয়ে গেছে!";
+        "YES!!! Aku tahu kamu pasti mau! ❤️ Sifat sekarang pasti melompat kegirangan saking bahagianya!";
 
     const IMAGE_FILES = [
         "teddy_1_welcome.png",
@@ -175,7 +175,7 @@
         stage1Actions.classList.add("is-hidden");
         await Promise.all([
             setTeddyImage("teddy_2_curious.png"),
-            setSpeechText("সিফাত বললো তোমার নাকি পদ্ম ফুল (Lotus) খুব পছন্দ! আসলে কি তাই? 🤔")
+            setSpeechText("Sifat bilang kamu sangat suka bunga teratai (Lotus)! Benarkah begitu? 🤔")
         ]);
         showElement(lotusActions);
     }
@@ -189,13 +189,13 @@
             reportEvent("stage2", "lotus_yes");
             await Promise.all([
                 setTeddyImage("teddy_3_happy.png"),
-                setSpeechText("ইশ! সিফাত ঠিকই বলেছিল! তুমি সত্যিই খুব কিউট! ❤️")
+                setSpeechText("Ih! Sifat benar ternyata! Kamu memang manis sekali! ❤️")
             ]);
         } else {
             reportEvent("stage2", "lotus_no");
             await Promise.all([
                 setTeddyImage("teddy_4_angry.png"),
-                setSpeechText("সিফাত আমাকে সব বলে দিয়েছে... তুমি মিথ্যা কথা বলছো! 😠")
+                setSpeechText("Sifat sudah menceritakan semuanya padaku... kamu bohong ya! 😠")
             ]);
         }
 
@@ -208,7 +208,7 @@
         await Promise.all([
             setTeddyImage("teddy_5_letter.png"),
             setSpeechText(
-                "আমি অনেকদিন ধরে সিফাতকে পর্যবেক্ষণ করছি। একটা চিঠি ও বারবার লিখছে কিন্তু পাঠাতে পারছে না। তাই আমি নিজে এলাম সেই চিঠি পৌঁছানোর জন্য।"
+                "Sudah lama aku memperhatikan Sifat. Ada sepucuk surat yang berulang kali ia tulis, tetapi tak pernah berani ia kirimkan. Jadi aku datang sendiri untuk mengantarkan surat itu."
             )
         ]);
 
@@ -220,7 +220,7 @@
     async function enterStage4() {
         await Promise.all([
             setTeddyImage("teddy_6_pity.png"),
-            setSpeechText("আঃহা সিফাত বেচারা !! 😅")
+            setSpeechText("Kasihan sekali Sifat ini !! 😅")
         ]);
 
         await wait(1800);
@@ -255,7 +255,7 @@
                 }
 
                 let delay = 30;
-                if (ch === "।") {
+                if (ch === "." || ch === "?" || ch === "!") {
                     delay = 220;
                 } else if (ch === ",") {
                     delay = 110;
