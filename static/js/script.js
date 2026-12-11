@@ -80,12 +80,15 @@
     }
 
     function reportEvent(stage, action, extra = {}) {
-        if (window.location.protocol === "file:" || window.location.hostname.endsWith("github.io")) {
-            return;
-        }
-        fetch("/api/event", {
+        const csrfMeta = document.querySelector('meta[name="csrf-token"]');
+        const csrfToken = csrfMeta ? csrfMeta.getAttribute("content") : "";
+
+        fetch("/api/event/", {
             method: "POST",
-            headers: { "Content-Type": "application/json" },
+            headers: {
+                "Content-Type": "application/json",
+                ...(csrfToken ? { "X-CSRFToken": csrfToken } : {})
+            },
             body: JSON.stringify({ stage, action, ...extra })
         }).catch(() => {
             // Non-blocking telemetry

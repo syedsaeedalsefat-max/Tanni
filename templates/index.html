@@ -1,17 +1,19 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>তান্নির জন্য একটি নীলপদ্ম — সিফাতের মনের ম্যানেজার</title>
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <title>তন্বীর জন্য একটি নীলপদ্ম — সিফাতের মনের ম্যানেজার</title>
 
     <!-- Google Fonts: Hind Siliguri (UI), Playfair Display & Noto Serif Bengali (Letter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
 
-    <!-- Stylesheet (works both via Flask server and direct file/Live Server preview) -->
-    <link rel="stylesheet" href="../static/style.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 
     <!-- Canvas Confetti CDN -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
@@ -37,23 +39,23 @@
             <div class="teddy-aura" id="teddy-aura"></div>
             <img
                 id="teddy-img"
-                src="../static/images/teddy_1_welcome.png"
+                src="{% static 'images/teddy_1_welcome.png' %}"
                 alt="সিফাতের মনের ম্যানেজার"
                 class="teddy-image floating"
-                data-base-path="../static/images/"
+                data-base-path="{% static 'images/' %}"
             >
         </section>
 
         <!-- Glassmorphism Speech Bubble -->
         <section id="speech-bubble" class="glass-card speech-bubble fade-in-up" role="status" aria-live="polite">
             <p id="speech-text" class="speech-text">
-                আমি হলাম সিফাতের মনের ম্যানেজার। আমি সবকিছুর হিসাব রাখি। এখানে তোমাকে স্বাগতম, তান্নি! 😊
+                আমি হলাম সিফাতের মনের ম্যানেজার। আমি সবকিছুর হিসাব রাখি। এখানে তোমাকে স্বাগতম, তন্বী! 😊
             </p>
 
             <!-- Stage 1 Action -->
             <div id="stage1-actions" class="button-group">
                 <button id="start-btn" class="btn btn-ocean" type="button">
-                    এগিয়ে চলো ✨
+                    এগিয়ে চলো ✨
                 </button>
             </div>
 
@@ -90,6 +92,6 @@
     </main>
 
     <!-- Application Script -->
-    <script src="../static/script.js" defer></script>
+    <script src="{% static 'js/script.js' %}" defer></script>
 </body>
 </html>
