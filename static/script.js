@@ -80,6 +80,9 @@
     }
 
     function reportEvent(stage, action, extra = {}) {
+        if (window.location.protocol === "file:" || window.location.hostname.endsWith("github.io")) {
+            return;
+        }
         fetch("/api/event", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
