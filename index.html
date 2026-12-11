@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>তান্নির জন্য একটি নীলপদ্ম — সিফাতের মনের ম্যানেজার</title>
+
+    <!-- Google Fonts: Hind Siliguri (UI), Playfair Display & Noto Serif Bengali (Letter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet (for GitHub Pages and direct root opening) -->
+    <link rel="stylesheet" href="static/style.css">
+
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+</head>
+<body>
+    <!-- Deep Ocean Atmospheric Layers -->
+    <div class="ocean-backdrop" aria-hidden="true">
+        <div class="ocean-glow ocean-glow--top"></div>
+        <div class="ocean-glow ocean-glow--bottom"></div>
+        <div class="ocean-waves"></div>
+    </div>
+
+    <!-- Floating Glowing Particles -->
+    <div id="particles-container" class="particles-container" aria-hidden="true"></div>
+
+    <!-- Floating Hearts for Grand Finale -->
+    <div id="hearts-container" class="hearts-container" aria-hidden="true"></div>
+
+    <!-- Main Interactive Stage -->
+    <main class="stage-container" id="app-stage">
+        <!-- Teddy Character Display -->
+        <section class="teddy-stage" aria-live="polite">
+            <div class="teddy-aura" id="teddy-aura"></div>
+            <img
+                id="teddy-img"
+                src="static/images/teddy_1_welcome.png"
+                alt="সিফাতের মনের ম্যানেজার"
+                class="teddy-image floating"
+                data-base-path="static/images/"
+            >
+        </section>
+
+        <!-- Glassmorphism Speech Bubble -->
+        <section id="speech-bubble" class="glass-card speech-bubble fade-in-up" role="status" aria-live="polite">
+            <p id="speech-text" class="speech-text">
+                আমি হলাম সিফাতের মনের ম্যানেজার। আমি সবকিছুর হিসাব রাখি। এখানে তোমাকে স্বাগতম, তান্নি! 😊
+            </p>
+
+            <!-- Stage 1 Action -->
+            <div id="stage1-actions" class="button-group">
+                <button id="start-btn" class="btn btn-ocean" type="button">
+                    এগিয়ে চলো ✨
+                </button>
+            </div>
+
+            <!-- Stage 2 Lotus Question Actions -->
+            <div id="lotus-actions" class="button-group is-hidden">
+                <button id="lotus-yes-btn" class="btn btn-green" type="button">
+                    হ্যাঁ (Yes)
+                </button>
+                <button id="lotus-no-btn" class="btn btn-red" type="button">
+                    না (No)
+                </button>
+            </div>
+        </section>
+
+        <!-- Stage 4 & 5: Glassmorphism Letter Container -->
+        <section id="letter-container" class="glass-card letter-container is-hidden" aria-live="polite">
+            <div class="letter-header">
+                <span class="letter-ornament">✦ নীলপদ্ম ও সমুদ্রের চিঠি ✦</span>
+            </div>
+            <div class="letter-body">
+                <p id="letter-text" class="letter-text"></p><span id="letter-cursor" class="typewriter-cursor" aria-hidden="true">|</span>
+            </div>
+
+            <!-- Stage 5 Final Proposal Buttons -->
+            <div id="proposal-actions" class="button-group proposal-actions is-hidden">
+                <button id="final-yes-btn" class="btn btn-yes-pulse" type="button">
+                    হ্যাঁ (Yes)
+                </button>
+                <button id="final-no-btn" class="btn btn-no-dodge" type="button">
+                    না (No)
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Application Script -->
+    <script src="static/script.js" defer></script>
+</body>
+</html>
