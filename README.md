@@ -19,3 +19,14 @@ python manage.py migrate
 python manage.py runserver
 ```
 Then open `http://127.0.0.1:8000` in your browser (note: run via `python manage.py runserver`, do not open `templates/index.html` directly as a file).
+
+## Deploying to Render
+
+The repository includes a Render Blueprint in `render.yaml`. In Render, create a
+new Blueprint and select this GitHub repository. Render will install the
+dependencies, collect static files, run database migrations, and start Django
+with Gunicorn. The service uses Render's generated `DJANGO_SECRET_KEY` and
+external hostname automatically.
+
+GitHub Pages cannot serve this Django project because it does not execute
+Python or render Django templates.
